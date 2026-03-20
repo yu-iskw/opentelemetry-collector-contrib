@@ -20,7 +20,7 @@ require (
 	go.opentelemetry.io/collector/consumer v1.49.1-0.20260114115623-0755152e21d3
 	go.opentelemetry.io/collector/receiver v1.49.1-0.20260114115623-0755152e21d3
 	go.uber.org/zap v1.27.1
-	google.golang.org/grpc v1.78.0
+	google.golang.org/grpc v1.79.3
 )
 
 require (
